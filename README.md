@@ -35,6 +35,7 @@ Each problem is stored in a separate directory, organized by LeetCode problem nu
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Soham-Nandi-016/DSA/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/Soham-Nandi-016/DSA/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
@@ -43,4 +44,12 @@ Each problem is stored in a separate directory, organized by LeetCode problem nu
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Soham-Nandi-016/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Soham-Nandi-016/DSA/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Soham-Nandi-016/DSA/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
