@@ -22,3 +22,15 @@ Each problem is stored in a separate directory, organized by LeetCode problem nu
 - Backtracking
 - Dynamic Programming
 - Tries & Bit Manipulation
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Soham-Nandi-016/DSA/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Soham-Nandi-016/DSA/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
