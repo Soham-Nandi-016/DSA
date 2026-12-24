@@ -29,8 +29,13 @@ Each problem is stored in a separate directory, organized by LeetCode problem nu
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Soham-Nandi-016/DSA/tree/master/0001-two-sum) |
+| [0283-move-zeroes](https://github.com/Soham-Nandi-016/DSA/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Soham-Nandi-016/DSA/tree/master/0001-two-sum) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/Soham-Nandi-016/DSA/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
